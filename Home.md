@@ -10,20 +10,16 @@ public class Konto {
 		GeldBetrag =+ eingezahlterBetrag;
 	}
 }
-
 abstract class Kunde {
 
 }
-
 public class Privatkunde implements Kunde {
 	private String vorname;
 	private String nachname;
 }
-
 public class Geschaeftskunde implements Kunde {
 	private String firmenname;
 }
-
 public class Adresse {
 	private String strasse;
 	private int hausnummer;
