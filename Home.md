@@ -1,4 +1,5 @@
 Übungsblatt Klassendiagramme Aufgabe 4
+(leider lässt sich die Einrückung nicht besser lösen)
 
 public class Konto {
 	private String bezeichnung;
