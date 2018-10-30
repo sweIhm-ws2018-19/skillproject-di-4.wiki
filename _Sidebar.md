@@ -1,1 +1,1 @@
-[Scientific Computing The Game Überblick](https://github.com/sweIhm-ws2018-19/skillproject-di-4/wiki/Scientific-Computing-The-Game)
+[Scientific Computing The Game: Überblick](https://github.com/sweIhm-ws2018-19/skillproject-di-4/wiki/Scientific-Computing-The-Game)
