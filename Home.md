@@ -6,9 +6,7 @@
 
 ![](https://user-images.githubusercontent.com/43779093/48302695-f3a0df80-e4ff-11e8-83da-e3be1b1e44e6.jpg)
 
-1.(b)Anwendungsfallbeschreibung
-
-[Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-di-4/files/2572225/Anwendungsfallbeschreibungen.pdf)
+[Anwendungsfallbeschreibung.pdf](https://github.com/sweIhm-ws2018-19/skillproject-di-4/files/2572225/Anwendungsfallbeschreibungen.pdf)
 
 2. Fachklassenmodell
 
