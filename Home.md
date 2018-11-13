@@ -1,2 +1,6 @@
 # Scientific Computing: The Game
 "Scientific Computing: The Game" ist ein interaktives RPG, indem man in die Rolle eines Studenten schlüpft und den Studiengang 'Scientific Computing' studiert. Als Student besucht man verschiedene Kurse, die aus Fragen bestehen. Am Ende eines Semesters wird eine Prüfung zu jedem Fach geschrieben. Je nachdem, ob man die Prüfungen schafft oder nicht, schafft man das Semester nicht, oder muss die Kurse im nächsten Semester wiederholen, oder kann bestimmte Kurse des nächsten Semesters nicht besuchen. Am Ende wenn alle Semester bestanden wurden, hat man das Spiel gewonnen.
+
+
+1. Anwendungsfalldiagramm
+![] (https://user-images.githubusercontent.com/43779093/48302695-f3a0df80-e4ff-11e8-83da-e3be1b1e44e6.jpg)
