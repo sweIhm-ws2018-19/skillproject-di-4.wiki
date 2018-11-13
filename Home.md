@@ -15,4 +15,4 @@
 ![](https://user-images.githubusercontent.com/43789418/48302678-c18f7d80-e4ff-11e8-97d0-f07307128ea2.jpg)
 
 
-3. Link zum [statischer Prototyp](https://app.invocable.com/projects/50528?version=dev)
+3. Link zum [statischer Prototyp](https://app.invocable.com/shared/projects/eaf886a313af4209b0d536e29e0c615041ed4dff)
