@@ -6,8 +6,8 @@
 
 
 ### Wesentliche User Stories:
-(-	Überarbeiten des Fachklassen) 
-(-	Verknüpfung zwischen der Alexa Developer Console und dem Java Code erstellen)
+-	(Überarbeiten des Fachklassen) 
+-	(Verknüpfung zwischen der Alexa Developer Console und dem Java Code erstellen)
 -	Neues Spiel starten
 -	Starte Semester
 -	Kurse wählen
