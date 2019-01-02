@@ -6,8 +6,7 @@
 1.    Fragen für die Fächer des zweiten und dritten Semesters hinzufügen 
 2.    Erklärungstexte für die Fächer der ersten drei Semester hinzufügen
 3.    Testen des Codes über Travis-CI und Sonarcloud
-4.     
-   a    Den Semesterabschluss und -übergang
-   b    Das Spielende
-   c    Ergänzend weitere Fragen und vlt. "Story-Elemente"
+4.    a) Den Semesterabschluss und -übergang
+b)       Das Spielende
+c)       Ergänzend weitere Fragen und vlt. "Story-Elemente"
       implementieren und mit Alexa verbinden
