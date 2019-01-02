@@ -10,3 +10,14 @@
 b)       Das Spielende
 c)       Ergänzend weitere Fragen und vlt. "Story-Elemente"
       implementieren und mit Alexa verbinden
+
+
+
+
+## To Do's:
+
+- UML Diagramme erstellen (Michi [Low Priority])
+- Fragen für sämtliche Fächer einstellen max. 10 pro Fach (Flo [High Priority])
+- Knappe Erklärungstexte erstellen (Flo [Low Priority])
+- Testen ermöglichen (Michi [High Priority])
+- Implementierung (Chris [High Priority])
