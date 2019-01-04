@@ -1,6 +1,5 @@
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-4/blob/master/UML/Scientific%20Computing%20The%20Logo.PNG)
 
-![](         skillproject-di-4/UML/Fachklassenmodell.jpg       )
 ![](https://github.com/sweIhm-ws2018-19/skillproject-di-4/blob/master/UML/Fachklassenmodell.png)
 
 ## Sprint-Ziele:
